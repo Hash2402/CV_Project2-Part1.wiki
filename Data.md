@@ -27,8 +27,8 @@ Data Augmentation Techniques Used: [e.g., flipping, rotation, cropping, brightne
 # 4. Accessing the Dataset
 The full dataset is available on Google Drive. Below are the links for each dataset split:
 
-Training Data: [Google Drive Link - Training Data]()
-Validation Data: [Google Drive Link - Validation Data]()
-Testing Data: [Google Drive Link - Testing Data]()
+* Training Data: [Google Drive Link - Training Data]()
+* Validation Data: [Google Drive Link - Validation Data]()
+* Testing Data: [Google Drive Link - Testing Data]()
 
 
