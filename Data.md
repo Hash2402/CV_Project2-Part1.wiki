@@ -11,21 +11,17 @@ Description: The image shows a basketball court with annotations for the ball.
 
 
 Annotations: Bounding boxes for objects of interest.
-### Sample Image 2:
-![hoop](https://github.com/user-attachments/assets/d3af24f4-78fd-4ea2-972d-54e3e31a3f3f)
-Description: The image shows a basketball court with annotations for the hoop.
-
 
 # 3. Dataset Details
 ### Dataset Size:
-Training Data: X images/videos.
-Validation Data: Y images/videos.
-Testing Data: Z images/videos.
+Training Data: 3288 images.
+Validation Data: 499 images.
+Testing Data: 656 images.
 ### Classes:
 Class 1: Basketball
 Class 2: Hoop
 Format: Annotations are in YoloV8 format.
-Data Augmentation Techniques Used: Rotation,Flipping, etc..
+Data Augmentation Techniques Used: Rotation, Flipping, etc..
 
 # 4. Accessing the Dataset
 The full dataset is available on Roboflow. Below are the links for each:
