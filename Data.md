@@ -4,7 +4,8 @@ This section provides an overview of the datasets used for training, validation,
 Below are some sample images/videos used in the training process:
 
 ### Sample Image 1:
-![annotation-basketball](https://github.com/user-attachments/assets/7437f02c-2faa-4a65-af8a-4d342cbbaa0b)
+
+![WhatsApp Image 2024-11-29 at 1 13 57 PM](https://github.com/user-attachments/assets/c24af9ea-ca6d-4fba-b895-960d5998f816)
 
 Description: The image shows a basketball court with annotations for the ball.
 
