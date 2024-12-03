@@ -28,7 +28,9 @@ Format: Annotations are in YoloV8 format.
 Data Augmentation Techniques Used: Rotation,Flipping, etc..
 
 # 4. Accessing the Dataset
-The full dataset is available on Google Drive. Below are the links for each dataset split:
+The full dataset is available on Roboflow. Below are the links for each:
+https://universe.roboflow.com/jack-gg6yw/basketball_and_hoop2/dataset/4
+https://universe.roboflow.com/eagle-eye/basketball-1zhpe/dataset/1
 
 
 
