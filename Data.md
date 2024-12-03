@@ -24,14 +24,12 @@ Testing Data: Z images/videos.
 ### Classes:
 Class 1: Basketball
 Class 2: Hoop
-Format: Annotations are in [format, e.g., COCO JSON, Pascal VOC XML, etc.].
-Data Augmentation Techniques Used: [e.g., flipping, rotation, cropping, brightness adjustment].
+Format: Annotations are in YoloV8 format.
+Data Augmentation Techniques Used: Rotation,Flipping, etc..
 
 # 4. Accessing the Dataset
 The full dataset is available on Google Drive. Below are the links for each dataset split:
 
-* Training Data: [Google Drive Link - Training Data]()
-* Validation Data: [Google Drive Link - Validation Data]()
-* Testing Data: [Google Drive Link - Testing Data]()
+
 
 
