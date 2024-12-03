@@ -1,6 +1,5 @@
 # 1. Overview of Data
-This section provides an overview of the datasets used for training, validation, and testing. The dataset is curated to train a model for [your specific task, e.g., object detection, classification, or segmentation].
-
+This section provides an overview of the datasets used for training, validation, and testing. The dataset is curated to train a model for ball and hoop detection.
 # 2. Examples of Data
 Below are some sample images/videos used in the training process:
 
