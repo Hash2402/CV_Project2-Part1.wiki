@@ -1,6 +1,6 @@
 # 1. Overview of Data
 This section provides an overview of the datasets used for training, validation, and testing. The dataset is curated to train a model for ball and hoop detection.We have combined two datasets from roboflow , one dataset contains images of just the ball while the other contains images of the ball and the hoop.
----
+
 # 2. Examples of Data
 Below are some sample images/videos used in the training process:
 
@@ -11,8 +11,8 @@ Below are some sample images/videos used in the training process:
 Description: The image shows a basketball court with annotations for the ball.
 
 
-Annotations: Bounding boxes for objects of interest.
-----
+
+
 # 3. Dataset Details
 ### Dataset Size:
 Training Data: 3288 images.
