@@ -8,11 +8,11 @@ The training and validation metrics were visualized using TensorBoard. The follo
 ### MaP Curves: Shows how the model's mean average precision improved over the epochs at different thresholds.
 ### Accuracy Curves: Displays the bounding box regression and class correctness over epochs.
 
-MaP Curves:
+Accuracy Curves:
 
 ![Screenshot 2024-11-28 191750](https://github.com/user-attachments/assets/ace5e1d6-3dfb-443b-9752-6e60b2d8f834)
 
-Accuracy Curves:
+MaP Curves:
 
 ![Screenshot 2024-11-28 191743](https://github.com/user-attachments/assets/421ac1a2-e820-47a3-88f7-da682e241fb3)
 
